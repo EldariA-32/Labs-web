@@ -1,0 +1,24 @@
+.cuerpo { 
+            font-family: sans-serif; 
+            text-align: center; 
+            margin-top: 50px; 
+        }
+
+.valor_cont {   
+                font-size: 3rem; 
+                font-weight: bold; 
+                display: block; 
+                margin: 20px 0; 
+            }
+
+.clic_stats { 
+                font-size: 0.9rem; 
+                color: #555; 
+                margin-top: 20px; 
+            }
+
+button {    
+            padding: 10px 20px; 
+            font-size: 1.2rem; 
+            cursor: pointer; 
+        }

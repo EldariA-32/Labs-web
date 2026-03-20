@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscar GitHub</title>
+    <link rel="stylesheet" href="perfil_style.css">
+    <script src="perfil_code.js" defer></script>
+</head>
+<body class="cuerpo">
+    <h1 class="titulo">Búsqueda de Perfil de GitHub</h1>
+    
+    <!-- Barra de búsqueda -->
+    <form id="formBusqueda">
+        <input type="text" id="inputUsuario" required placeholder="Introduce nombre de usuario">
+        <input type="submit" id="busca" value="Buscar">
+    </form>
+
+    <!-- Mensaje de error o éxito -->
+    <p id="mensaje"></p>
+
+    <!-- Perfil del usuario -->
+    <div id="perfil" class="oculto">
+        <img id="avatar" src="" alt="Avatar" width="100">
+        <h2 id="username"></h2>
+        <p id="bio"></p>
+        <p>Repositorios: <span id="repos"></span></p>
+        <p>Seguidores: <span id="followers"></span></p>
+        <a id="linkGithub" href="#" target="_blank">Ver en GitHub</a>
+    </div>
+
+    <!-- Lista de repositorios -->
+    <div id="repositorios" class="oculto">
+        <h3>Repositorios:</h3>
+        <ul id="listaRepos"></ul>
+    </div>
+</body>
+</html>

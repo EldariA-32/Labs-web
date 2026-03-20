@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Base de Datos de Empleados</title>
+    <link rel="stylesheet" href="db_style.css">
+    <script src="db_code.js" defer></script>
+</head>
+<body class="cuerpo">
+    <div class="bd_cuerpo">
+        <h1 class="titulo">Sistema de Gestión de Empleados</h1>
+
+        <!-- Formulario para añadir empleados -->
+        <div class="seccion_form">
+            <h2 class="titulo2">Añadir Nuevo Empleado</h2>
+            <form id="empleado_form">
+                <div class="fila_form">
+                    <div class="grupo_form">
+                        <label for="nombre" class="titulo_grupo">Nombre:</label>
+                        <input type="text" id="nombre" class="entradas" required>
+                    </div>
+                    
+                    <div class="grupo_form">
+                        <label for="apellido" class="titulo_grupo">Apellido:</label>
+                        <input type="text" id="apellido" class="entradas" required>
+                    </div>
+                </div>
+
+                <div class="fila_form">
+                    <div class="grupo_form">
+                        <label for="email" class="titulo_grupo">Email:</label>
+                        <input type="email" id="email" class="entradas" required>
+                    </div>
+                    
+                    <div class="grupo_form">
+                        <label for="telefono" class="titulo_grupo">Teléfono:</label>
+                        <input type="tel" id="telefono" class="entradas" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="grupo_form">
+                        <label for="salario" class="titulo_grupo">Salario (CUP):</label>
+                        <input type="number" id="salario" class="entradas" required>
+                    </div>
+                    
+                    <div class="grupo_form">
+                        <label for="fecha" class="titulo_grupo">Fecha de Nacimiento:</label>
+                        <input type="date" id="fecha" class="entradas" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="imagen" class="titulo_grupo">Foto de Perfil (Opcional):</label>
+                    <input type="file" id="imagen" class="entradas" accept="image/*">
+                </div>
+
+                <input type="submit" class="add_btn" value="Añadir Empleado">
+            </form>
+        </div>
+
+        <!-- Tabla de empleados -->
+        <div class="seccion_tabla">
+            <h2>Lista de Empleados <span id="cont_empleado">(0)</span></h2>
+            
+            <div class="busqueda">
+                <input type="text" id="ent_busqueda" placeholder="Buscar por nombre, email o teléfono...">
+            </div>
+
+            <table class="tabla_empleados">
+                <thead>
+                    <tr>
+                        <th>Foto</th>
+                        <th>Nombre Completo</th>
+                        <th>Email</th>
+                        <th>Teléfono</th>
+                        <th>Salario</th>
+                        <th>Edad</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="t_body">
+                    <!-- Las filas se generan con JavaScript -->
+                </tbody>
+            </table>
+
+            <div id="noEmpleados" class="noDatos">
+                <p>No hay empleados registrados</p>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+</html>

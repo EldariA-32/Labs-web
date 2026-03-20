@@ -1,0 +1,39 @@
+.cuerpo {  
+            font-family: sans-serif; 
+            text-align: center; 
+            margin-top: 50px; 
+        }
+
+#entradaTexto { 
+                    padding: 10px; 
+                    font-size: 1rem; 
+                    width: 300px; 
+                }
+
+#comprueba { 
+                padding: 10px 20px; 
+                font-size: 1rem; 
+                cursor: pointer; 
+                background-color: #007BFF; 
+                color: white; 
+                border: none; 
+                border-radius: 4px; 
+            }
+
+.seccion_res {  
+                margin-top: 20px; 
+                font-size: 1.2rem; 
+            }
+
+/*Clases para retroalimentación visual*/
+.error {    
+            color: red; 
+            font-weight: bold; 
+        }
+        
+.success {  
+            color: green; 
+            font-weight: bold; 
+        }
+
+.fail { color: #d9534f; }

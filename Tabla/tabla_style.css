@@ -1,0 +1,119 @@
+.cuerpo {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 20px;
+}
+
+.cuerpo_tabla {
+    max-width: 900px;
+    margin: 0 auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.titulo { 
+    text-align: center; 
+    color: #333; 
+}
+
+/* Estilos del formulario */
+.cuerpo_form {
+    background-color: #e9ecef;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.entradas {
+    margin-bottom: 10px;
+}
+
+.titulo_in { 
+    display: block; 
+    margin-bottom: 5px; 
+    font-weight: bold; 
+}
+
+.inputs {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.boton {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#submitBtn { 
+    background-color: #28a745; 
+    color: white; 
+}
+
+#submitBtn:hover { background-color: #218838; }
+
+#cancelBtn { 
+    background-color: #dc3545; 
+    color: white; 
+    margin-left: 5px;
+}
+
+/* Estilos de la barra de búsqueda */
+.search_bar { margin-bottom: 15px; }
+
+#search_ent { 
+    width: 100%; 
+    padding: 10px; 
+    box-sizing: border-box; 
+}
+
+/* Estilos de la tabla */
+.tabla {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.columnas {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+} 
+
+.celda {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+.celda:hover { background-color: #0056b3; }
+
+.columnas:hover { background-color: #f1f1f1; }
+
+/* Botones de acción */
+.action-btn {
+    padding: 5px 10px;
+    margin-right: 5px;
+    font-size: 12px;
+}
+
+.edit-btn { 
+    background-color: #ffc107; 
+    color: #333; 
+}
+
+.delete-btn { 
+    background-color: #dc3545; 
+    color: white; 
+}

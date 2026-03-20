@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla Personalizada</title>
+    <link rel="stylesheet" href="tabla_style.css">
+    <script src="tabla_code.js" defer></script>
+</head>
+<body class="cuerpo">
+
+    <div class="cuerpo_tabla">
+        <h1 class="titulo">Editor de Elementos de Tabla</h1>
+
+        <!-- Formulario para añadir y editar elementos -->
+        <div class="cuerpo_form">
+            <h3 id="titulo_form">Añadir Nuevo Elemento</h3>
+            <form id="form_data">
+                <!-- Campo oculto para guardar el ID mientras se edita -->
+                <input type="hidden" id="edit_id">
+                
+                <div class="entradas">
+                    <label for="nombre" class="titulo_in">Nombre:</label>
+                    <input type="text" id="nombre" class="inputs" required>
+                </div>
+                
+                <div class="entradas">
+                    <label for="categoria" class="titulo_in">Categoría:</label>
+                    <input type="text" id="categoria" class="inputs" required>
+                </div>
+                
+                <div class="entradas">
+                    <label for="año" class="titulo_in">Año:</label>
+                    <input type="number" id="año" class="inputs" required>
+                </div>
+
+                <input type="submit" id="submitBtn" class="boton" value="Añadir">
+                <button type="button" id="cancelBtn" class="boton" style="display: none;">Cancelar Edición</button>
+            </form>
+        </div>
+
+        <!-- Barra de búsqueda -->
+        <div class="search_bar">
+            <input type="text" id="search_ent" placeholder="Filtrar por nombre, categoría o año">
+        </div>
+
+        <!-- Tabla -->
+        <table class="tabla">
+            <thead>
+                <tr class="columnas">
+                    <!-- Los onclick llaman a la función de ordenar -->
+                    <th class="celda" onclick="sortTable('nombre')">Nombre ↕</th>
+                    <th class="celda" onclick="sortTable('categoria')">Categoría ↕</th>
+                    <th class="celda" onclick="sortTable('año')">Año ↕</th>
+                    <th class="celda">Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="t_body">
+                <!-- Aquí se insertarán las filas con JavaScript -->
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>

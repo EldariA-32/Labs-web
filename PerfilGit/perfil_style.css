@@ -1,0 +1,91 @@
+.cuerpo {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f5f5f5;
+}
+
+.titulo {
+    text-align: center;
+    color: #333;
+}
+
+#formBusqueda {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+#inputUsuario {
+    flex: 1;
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+#busca {
+    padding: 10px 20px;
+    background-color: #0366d6;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+#mensaje {
+    text-align: center;
+    font-weight: bold;
+    min-height: 20px;
+}
+
+.error {
+    color: #cb2431;
+}
+
+.exito {
+    color: #28a745;
+}
+
+.oculto {
+    display: none;
+}
+
+#perfil {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#avatar {
+    border-radius: 50%;
+    border: 3px solid #ddd;
+}
+
+#listaRepos {
+    list-style: none;
+    padding: 0;
+}
+
+#listaRepos li {
+    background: white;
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 4px;
+    border-left: 4px solid #0366d6;
+}
+
+#listaRepos a {
+    color: #0366d6;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#listaRepos a:hover {
+    text-decoration: underline;
+}
